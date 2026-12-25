@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Toronto G1 test prep</title>
+<meta name="claude:search" content="A bilingual English and French practice app for Ontario's G1 written driving test, with Toronto-specific questions. People answer sign and rule questions with instant explanations, take a 40-question mock test, browse a road sign gallery, study key numbers and track progress. Bright sign-yellow page with drawn road signs on a post. Also: driver's licence quiz, learner's permit practice test, driving theory test.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free G1 practice test for Toronto and Ontario, in English and French. 113 questions, mock tests and road signs. No download, no sign-up.">
+<meta property="og:type" content="website"><meta property="og:title" content="Toronto G1 test prep"><meta property="og:description" content="Free G1 practice in English and French. No download, no sign-up."><meta property="og:image" content="https://ryino.github.io/toronto-g1-prep/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc91f"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+@font-face{font-family:Overpass;font-weight:400;font-display:swap;src:url(fonts/overpass-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:600;font-display:swap;src:url(fonts/overpass-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:800;font-display:swap;src:url(fonts/overpass-latin-800-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1d25);--ink:light-dark(#17181a,#f2f4f3);--soft:light-dark(#5a5d62,#a9b8bd);--field:light-dark(#ffc91f,#17475a);--card:light-dark(#fff,#0f2a35);--line:light-dark(#d9dadd,#2c4a56);--road:light-dark(#3b3e43,#07131a);--red:light-dark(#c4161c,#ff8a85);--ok:light-dark(#0a6b38,#6fdb9c);--okbg:light-dark(#e2f5e9,#123f2c);--nobg:light-dark(#fde7e6,#4a2024);--btn:light-dark(#17181a,#f2f4f3);--btnt:light-dark(#fff,#0c1d25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Overpass,"Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:22px;line-height:1.1;font-weight:800}h2{font-size:clamp(30px,5vw,44px);line-height:1.05;font-weight:800;text-wrap:balance}h3{font-size:20px;line-height:1.25;font-weight:800}
+.w{max-width:1180px;margin:auto;padding-inline:max(16px,3vw)}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.go{background:var(--btn);color:var(--btnt);border:0;border-radius:8px;padding:12px 22px;font-weight:800}
+.alt{background:none;border:2px solid currentColor;border-radius:8px;padding:10px 18px;font-weight:600}
+.go:disabled,.alt:disabled{opacity:.4;cursor:default}
+.soft{color:var(--soft)}a{color:inherit}
+svg{display:block}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="mk" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="2.9" markerHeight="2.9" orient="auto"><path d="M0 0 10 5 0 10z" fill="#141414"/></marker>
+<marker id="mw" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#fff"/></marker></defs></svg>
+<style>
+header{background:var(--field)}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding-block:14px}
+#lang{margin-left:auto;background:none;border:2px solid currentColor;border-radius:8px;padding:2px 14px;font-weight:600;font-size:15px}nav{display:flex;flex-wrap:wrap;gap:2px}nav a{display:flex;align-items:center;min-height:44px;padding:0 13px;border-radius:8px;text-decoration:none;font-weight:600}
+nav a[aria-current]{background:var(--btn);color:var(--btnt)}
+@media(max-width:860px){nav{width:100%;order:3}header h1{flex:1}}@media(max-width:600px){header h1{font-size:19px}nav{justify-content:space-between}nav{gap:0;flex-wrap:nowrap}nav a{padding:0 5px;font-size:clamp(13px,3.6vw,14px);white-space:nowrap}}
+</style>
+<header><div class="w"><h1 data-t9="title">Toronto G1 test prep</h1><nav data-l9="sections" aria-label="Sections"><a href="#practice" data-t9="practice">Practice</a><a href="#mock" data-t9="mock">Mock test</a><a href="#signs" data-t9="signs">Signs</a><a href="#rules" data-t9="rules">Rules</a><a href="#progress" data-t9="progress">Progress</a></nav><button id="lang" data-t9="other" lang="fr">Français</button></div></header>
+<main>
+<style>
+.stage{background:var(--field)}.stage .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 36px;min-height:min(720px,calc(100vh - 74px))}
+.pic{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-top:20px}
+.pic .face{width:min(100%,340px);position:relative;z-index:2;filter:drop-shadow(5px 6px 0 #0003)}
+.pic .pole{width:14px;flex:1;min-height:110px;background:linear-gradient(90deg,#d5d8db 45%,#8d9297 45%);margin-top:-14px;position:relative;z-index:1}
+.stage{position:relative;overflow:hidden}.stage::after{content:"";position:absolute;inset:auto 0 0;height:64px;background:linear-gradient(var(--road),var(--road)) 0 0/100% 100%}
+.stage::before{content:"";position:absolute;z-index:1;inset:auto 0 28px;height:7px;background:repeating-linear-gradient(90deg,#fff 0 54px,transparent 54px 100px)}
+.stage .w{position:relative;z-index:2}
+.blade{background:#fff;color:#17181a;border:4px solid #17181a;border-radius:10px;padding:22px 24px 18px;font-size:clamp(24px,3.4vw,38px);line-height:1.05;font-weight:800;text-align:center;width:min(100%,360px)}
+.ask{align-self:center;padding-block:24px 92px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}.chips button{border:2px solid currentColor;background:none;border-radius:22px;padding:4px 15px;font-weight:600;font-size:15px}.chips [aria-pressed=true]{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
+.sheet{background:var(--card);border-radius:14px;padding:clamp(16px,2.4vw,28px)}
+.sheet h2{font-size:clamp(21px,2.6vw,28px);line-height:1.2;margin:6px 0 16px}
+.opts{display:grid;gap:8px}.opts button{display:flex;gap:12px;align-items:center;text-align:left;background:none;border:2px solid var(--line);border-radius:10px;padding:10px 14px;line-height:1.3}
+.opts button:hover:not(:disabled){border-color:var(--ink)}.opts button:disabled{cursor:default}
+.opts b{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid;display:grid;place-items:center;font-size:14px;padding-top:2px}
+.opts .sel{border-color:var(--ink);background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.opts .yes{border-color:var(--ok);background:var(--okbg)}.opts .no{border-color:var(--red);background:var(--nobg)}
+.why{margin-top:14px}.why strong{display:block;font-size:19px}.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+@media(max-width:700px){.stage .w{display:block;min-height:0}.pic{padding-top:14px}.pic .face{width:170px}.pic .face.blade{width:min(100%,300px);padding:14px}.pic .pole{flex:none;height:26px;min-height:0;margin-top:-8px}.ask{padding-block:0 84px}.chips{margin:0 0 10px}}
+</style>
+<section id="v-practice"><div class="stage"><div class="w"><div class="pic" id="p-pic"></div><div class="ask"><div class="chips" id="p-chips" role="group" data-l9="qset" aria-label="Question set"></div><div class="sheet" id="p-q" aria-live="polite"></div></div></div></div></section>
+<style>
+.band{padding-block:clamp(28px,4vw,52px)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 44px}
+.big{font-size:clamp(54px,9vw,96px);font-weight:800;line-height:1}.lead{font-size:19px;max-width:60ch;margin-top:12px}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:14px}.dots button{width:44px;border:2px solid currentColor;background:none;border-radius:8px;font-size:14px;padding:3px 0 0}.dots .has{background:var(--btn);color:var(--btnt);border-color:var(--btn)}.dots [aria-current]{outline:3px solid var(--red);outline-offset:1px}
+.dots i{flex-basis:100%;font-style:normal;font-weight:600;font-size:15px}
+.miss{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding-block:18px;border-top:2px solid var(--line)}
+</style>
+<section id="v-mock" hidden></section>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 18px;margin-top:22px}
+.grid button{background:none;border:0;padding:8px;text-align:center;border-radius:10px;font-size:15px;line-height:1.3;display:flex;flex-direction:column;align-items:center;gap:10px}.grid svg{width:112px}.grid button:hover{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.grid strong{display:block;font-size:16px}.grid small{display:block;font-size:14px;color:var(--soft);margin-top:3px}
+</style>
+<section id="v-signs" hidden><div style="background:var(--field)"><div class="w band"><h2 data-t9="sH">Learn the signs by shape and colour first</h2><p class="lead" data-t9="sP">Red tells you to stop or forbids something. Yellow diamonds warn. Orange means road work. Tap a sign to show or hide its meaning.</p><div class="row chips" id="s-chips" role="group" data-l9="signtype" aria-label="Sign type"></div><button class="go" id="s-hide">Hide meanings and quiz myself</button></div></div><div class="w band"><div class="grid" id="s-grid" style="margin:0"></div></div></section>
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 28px}.nums b{display:block;font-size:42px;line-height:1.05;font-weight:800}@media(max-width:600px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;font-size:15px}.nums b{font-size:32px}}.topic{border-top:4px solid var(--ink);padding-top:14px}.topic ul{margin:10px 0 0;padding-left:20px}.topic li{margin-bottom:8px}
+</style>
+<section id="v-rules" hidden><div style="background:var(--field)"><div class="w band"><h2 data-t9="nH">The numbers worth memorizing</h2><div class="nums" id="r-nums" style="margin-top:28px"></div></div></div>
+<div class="w band"><div class="two" id="r-topics"></div></div>
+<div class="w band" style="padding-top:0"><h2 data-t9="tH">Test day</h2><div class="two" style="margin-top:20px"><p data-h9="t1"></p><p data-h9="t2"></p><p data-h9="t3"></p></div></div></section>
+<style>.bar{height:16px;border-radius:8px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--ok)}.bars{display:grid;gap:18px}.bars div>span{float:right}</style>
+<section id="v-progress" hidden></section>
+</main>
+<footer class="w soft" style="padding-block:22px;font-size:14px"><button class="alt" id="share" data-t9="share" hidden style="margin-bottom:14px">Copy link to share</button><p data-t9="foot"></p></footer>
+<script src="fr.js"></script>
+<script>
+{
+// ---------- sign drawing ----------
+const K='#141414',RED='#d01c22',YEL='#ffd200',ORG='#ff8a1c',GRN='#0a8a45';
+const P=(d,w=7,c=K,m='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" ${m}/>`;
+const A=(d,w=7)=>P(d,w,K,'marker-end="url(#mk)"'), AW=(d,w=7)=>P(d,w,'#fff','marker-end="url(#mw)"');
+const F=(d,c=K)=>`<path d="${d}" fill="${c}"/>`,C=(x,y,r,c=K)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const T=(s,x,y,z,c=K)=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" text-anchor="middle" font-weight="800" font-family="Overpass,Arial,sans-serif">${s}</text>`;
+const dia=(s,c=YEL)=>`<rect x="17" y="17" width="66" height="66" rx="6" transform="rotate(45 50 50)" fill="${c}"/><rect x="19.5" y="19.5" width="61" height="61" rx="4" transform="rotate(45 50 50)" fill="none" stroke="${K}" stroke-width="1.6"/>${s}`;
+const box=(s,c='#fff',x=12,y=6,w=76,h=88)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${c}"/><rect x="${x+2}" y="${y+2}" width="${w-4}" height="${h-4}" rx="4.5" fill="none" stroke="${c==='#fff'?K:'#fff'}" stroke-width="1.6"/>${s}`;
+const sq=s=>box(s,'#fff',6,6,88,88);
+const ban=s=>sq(s+`<circle cx="50" cy="50" r="34" fill="none" stroke="${RED}" stroke-width="7"/>`+P('M26 26 74 74',7,RED));
+const allow=s=>sq(s+`<circle cx="50" cy="50" r="35" fill="none" stroke="${GRN}" stroke-width="6"/>`);
+const g=(s,x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})">${s}</g>`;
+const man=C(0,-17,4.5)+P('M0-11 0 3M0 3-7 17M0 3 8 16M0-8-8 0M0-8 8-1',4.6);
+const bike=`<g fill="none" stroke="${K}" stroke-width="2.6"><circle cx="-12" cy="6" r="8"/><circle cx="12" cy="6" r="8"/><path d="M-12 6-6-7H7L0 6ZM0 6-7-10M-11-10H-3M12 6 6-11H12"/></g>`;
+const car=F('M-10 9V-1L-7-9H7L10-1V9H6V6H-6V9Z')+F('M-5.5-6.5H5.5L7-1H-7Z','#fff');
+const oct=(k=1,c=RED)=>`<polygon transform="translate(50 50) scale(${k})" points="-18,-44 18,-44 44,-18 44,18 18,44 -18,44 -44,18 -44,-18" fill="${c}"/>`;
+const lamp=(on,extra='')=>`<rect x="30" y="4" width="40" height="92" rx="8" fill="#f2c200"/><rect x="34" y="8" width="32" height="84" rx="5" fill="#1b1c1e"/>`+['r','y','g'].map((l,i)=>C(50,23+i*27,11,on.includes(l)?{r:'#ff3b34',y:'#ffc61a',g:'#2fd673'}[l]:'#45484c')).join('')+extra;
+const rays=(y,c)=>P(`M22 ${y}H12M78 ${y}H88M24 ${y-12}15 ${y-18}M76 ${y-12}85 ${y-18}M24 ${y+12}15 ${y+18}M76 ${y+12}85 ${y+18}`,4,c);
+// id, type, meaning, note, art, three wrong answers
+const SIGNS=[
+['stop','Regulatory','Come to a complete stop, and go only when the way is clear','Stop at the stop line. If there is none, stop at the crosswalk, then the sidewalk edge, then the edge of the intersection.',oct()+`<polygon points="33,9 67,9 91,33 91,67 67,91 33,91 9,67 9,33" fill="none" stroke="#fff" stroke-width="2.4"/>`+T('STOP',50,60,27,'#fff'),'Slow down and go if no one is coming','Stop only if other vehicles are waiting','Stop only when pedestrians are present'],
+['yield','Regulatory','Let traffic in or close to the intersection go first','You must yield the right-of-way. Stop if you need to, and go when the way is clear.',F('M4 12H96L50 92Z',RED)+F('M20 21H80L50 74Z','#fff'),'Come to a full stop every time','You have the right-of-way over cross traffic','Merge without slowing down'],
+['noentry','Regulatory','Do not enter this road','You will see it at freeway exit ramps and at the wrong end of one-way streets.',sq(C(50,50,36,RED)+`<rect x="25" y="43" width="50" height="14" fill="#fff"/>`),'No stopping on this road','Road closed for construction only','No parking past this point'],
+['oneway','Regulatory','Traffic flows only in the direction of the arrow','This marks a one-way street. Common in downtown Toronto.',`<rect x="2" y="30" width="96" height="40" rx="5" fill="${K}"/>`+AW('M12 50H78',13)+T('ONE WAY',44,53.5,9),'You must turn right at the next intersection','The road curves to the right','The right lane is closed ahead'],
+['noleft','Regulatory','No left turn at this intersection','A red circle with a line through it means the action shown is not allowed.',ban(A('M58 72V46H40',7)),'Left turn only','Left lane ends ahead','Left turns allowed on a green light only'],
+['nostraight','Regulatory','You may not drive straight through the intersection','You must turn instead of continuing ahead.',ban(A('M50 74V40',8)),'No passing on this road','One-way traffic ahead','Straight-through traffic has priority'],
+['nouturn','Regulatory','No U-turns','Even where no sign is posted, a U-turn needs a clear view of at least 150 metres in both directions.',ban(P('M62 70V46a11 11 0 0 0-22 0V54',7,K,'marker-end="url(#mk)"')),'No left turns','Sharp curve in the road ahead','The road ends, so you must turn around'],
+['nortor','Regulatory','No right turn while the light is red','Without this sign, you may turn right on red after a complete stop when the way is clear.',ban(`<g transform="translate(-2 0)"><rect x="29" y="33" width="13" height="32" rx="3" fill="${K}"/>${C(35.5,40,4,'#ff3b34')}${C(35.5,49,4,'#777')}${C(35.5,58,4,'#777')}</g>`+A('M50 68V48H62',6)),'Right turns are never allowed here','Stop, then turn right on red','Traffic light ahead, prepare to turn right'],
+['nopark','Regulatory','No parking in the area between the signs','You may stop briefly to load or unload goods or to let passengers in or out, but you may not park.',ban(T('P',50,69,54)),'No stopping, even for a moment','Paid parking only','Parking for permit holders only'],
+['nostop','Regulatory','No stopping between the signs, even for a moment','This is stricter than no parking. You may not stop to pick up or drop off anyone.',ban(oct(.42)),'Stop sign ahead','No parking, but dropping off passengers is fine','The stop sign has been removed'],
+['speed','Regulatory','You may not drive faster than 50 km/h','This is a legal maximum in good conditions. Drive slower in snow, rain or heavy traffic.',box(T('MAXIMUM',50,28,14)+T('50',50,69,43)+T('km/h',50,85,13)),'You should not drive slower than 50 km/h','50 km/h is suggested for the curve ahead','The next exit is 50 kilometres away'],
+['nopass','Regulatory','Do not pass on this stretch of road','Hills, curves or intersections ahead make passing unsafe here.',ban(g(car,37,50,1.05)+g(car,63,50,1.05)),'Two lanes of traffic ahead','No cars allowed on this road','Keep a two-second gap behind other cars'],
+['keepright','Regulatory','Keep to the right of the traffic island','The curved arrow shows the path around the island or obstacle.',box(A('M40 86C40 62 66 66 66 34',8)+F('M24 24h16v26l-8 10-8-10z')),'Right turn only','The road curves sharply right','Slower traffic must pull over'],
+['twowayleft','Regulatory','Centre lane is only for left turns, from either direction','Drivers going both ways share this lane to turn left. Never use it to pass.',box(A('M40 82V62C40 54 34 52 28 52',6)+A('M60 18V38C60 46 66 48 72 48',6)),'U-turns are allowed in the centre lane','The two lanes ahead cross over','Use the centre lane to pass slower vehicles'],
+['hov','Regulatory','Lane reserved for buses and vehicles with at least the number of people shown','The diamond marks a high occupancy vehicle (HOV) lane. You may only enter or leave where the lines are broken.',box(F('M50 14 66 34 50 54 34 34Z','#fff')+F('M50 23 59 34 50 45 41 34Z',K)+T('2+',50,82,28,'#fff'),K),'Lane for vehicles with two or more axles','Two lanes merge ahead','Two-hour parking lane'],
+['access','Regulatory','Parking only for vehicles displaying a valid accessible parking permit','The permit must be displayed, and the permit holder must be travelling in the vehicle.',box(`<circle cx="50" cy="29" r="17" fill="none" stroke="${GRN}" stroke-width="4.5"/>`+T('P',50,37.5,24)+`<rect x="33" y="53" width="34" height="34" rx="3" fill="#1557b0"/>`+C(47,59,3,'#fff')+P('M47 63V72H55L59 81M47 66H54M44 68a7.5 7.5 0 1 0 9.5 9.5',2.8,'#fff')),'Hospital parking only','Parking for seniors only','Wheelchairs crossing ahead'],
+['bikeroute','Regulatory','Official bicycle route','A green circle means the activity is allowed. Expect cyclists and give them at least one metre when passing.',allow(g(bike,50,52,1.15)),'Bicycles are not allowed','Bicycle parking area','Cyclists must get off and walk'],
+['nobikes','Regulatory','No bicycles on this road','A green circle would mean the opposite: bicycles are permitted.',ban(g(bike,50,52,1.1)),'Bicycle route ends for drivers','Bicycle lane is closed for repairs','Watch for cyclists crossing'],
+['noped','Regulatory','No pedestrians on this road','You will often see this near freeways and ramps.',ban(g(man,50,51,1.25)),'Pedestrian crossing ahead','School crossing ahead','Pedestrians have the right-of-way'],
+['safety','Regulatory','Traffic fines are increased in this zone','Community safety zones mark areas where people are at greater risk, such as near schools.',box(`<rect x="16" y="10" width="68" height="46" rx="3" fill="${K}"/>`+T('COMMUNITY',50,26,10.5,'#fff')+T('SAFETY',50,38,10.5,'#fff')+T('ZONE',50,50,10.5,'#fff')+T('FINES',50,71,11)+T('INCREASED',50,84,11)),'Police station ahead','Only local residents may enter','Neighbourhood parking permit required'],
+['crossbuck','Warning','Railway tracks cross the road here','Slow down, look both ways and be ready to stop. If a train is coming, stop at least 5 metres from the nearest rail.',['45','-45'].map(a=>`<rect x="2" y="41" width="96" height="18" transform="rotate(${a} 50 50)" fill="${RED}"/>`).join('')+['45','-45'].map(a=>`<rect x="5" y="44" width="90" height="12" transform="rotate(${a} 50 50)" fill="#fff"/>`).join(''),'Road closed ahead','Dangerous intersection with no lights','Hospital or first aid station'],
+['school','Warning','School zone: slow down and watch for children','The five-sided shape is used only for school signs.',F('M50 4 95 42V95H5V42Z','#c9ea2b')+P('M50 8 91 43V91H9V43Z',1.8)+g(man,36,62,1.15)+g(man,64,65,1),'Playground with no road access','Pedestrians are not allowed','Family parking area'],
+['narrowbridge','Warning','Narrow bridge ahead','Slow down and move to your side of the road.',dia(P('M32 26V38L40 44V58L32 64V76M68 26V38L60 44V58L68 64V76',6)),'Divided road ahead','Two lanes merge into one','Road widens ahead'],
+['intersect','Warning','Intersection ahead','The arrow shows which direction of traffic has the right-of-way.',dia(A('M50 76V34',8)+P('M28 54H72',7)),'Hospital ahead','Railway crossing ahead','You must go straight ahead'],
+['roundabout','Warning','Roundabout ahead: reduce speed','Traffic goes counter-clockwise. Yield to vehicles already in the roundabout.',dia([0,120,240].map(a=>`<g transform="rotate(${a} 50 50)">${A('M66 59A18.5 18.5 0 0 0 62 36',6)}</g>`).join('')),'U-turn permitted ahead','Winding road ahead','Traffic goes clockwise around a park'],
+['sharp','Warning','Sharp turn in the road ahead','Slow down before the turn, not in the middle of it.',dia(A('M42 74V46H60',8)),'Right turn only','Side road on the right','One-way street to the right'],
+['winding','Warning','Winding road ahead','Expect several curves in a row.',dia(A('M50 78C50 66 40 66 40 57S60 50 60 42 50 38 50 30',7)),'Slippery road when wet','Road splits into two','Lane shifts for construction'],
+['chevron','Warning','Sharp curve in the direction the arrow points','Several of these are often posted along the outside of a curve.',box(F('M30 18H54L74 50 54 82H30L50 50Z'),YEL,16,4,68,92),'One-way street','Exit ramp on the right','Passing lane on the right'],
+['narrows','Warning','Pavement narrows ahead','The road has less width on both sides.',dia(P('M32 76V58L42 44V26M68 76V58L58 44V26',6)),'Divided highway begins','Bridge that opens for boats','Two roads join from the right'],
+['laneends','Warning','Right lane ends ahead','Drivers in the right lane must merge safely into the lane on the left.',dia(P('M34 76V26M66 76V62L56 44V26',6)+P('M50 76V54',4,K,'stroke-dasharray="7 5"')),'Left lane ends ahead','Road curves to the left','Passing lane begins on the right'],
+['merge','Warning','Two roads going the same way are about to join','Drivers on both roads are equally responsible for merging smoothly.',dia(A('M46 78V32',8)+P('M66 72C66 58 48 62 47 50',6)),'Side road where traffic must stop','The road ahead splits into two','Left turn only from the right lane'],
+['divbegins','Warning','Divided highway begins: keep right of the median','Traffic going opposite ways is about to be separated by a median.',dia(F('M44 20h12v14l-6 8-6-8z')+A('M36 40V66',6.5)+A('M64 76V48',6.5)),'Divided highway ends','Two-way left-turn lane ahead','Narrow bridge ahead'],
+['stopahead','Warning','Stop sign ahead: slow down','You may not be able to see the stop sign yet, so start slowing now.',dia(`<g transform="translate(0 9)">${oct(.4)}</g>`+A('M50 37V25',6)),'Stop here immediately','No stopping zone ahead','Traffic lights are out of service'],
+['lights','Warning','Traffic lights ahead: slow down','Be ready to stop for a red or yellow light.',dia(`<rect x="37" y="24" width="26" height="54" rx="6" fill="${K}"/>`+C(50,34,6.5,'#ff3b34')+C(50,51,6.5,'#ffc61a')+C(50,68,6.5,'#2fd673')),'Traffic lights are broken ahead','Railway signal ahead','Pedestrian signal ahead'],
+['slippery','Warning','Pavement is slippery when wet','Slow down and drive with caution. Avoid sudden braking or steering.',dia(g(car,50,37,1.15)+P('M42 54C34 61 50 66 41 76M58 54C50 61 66 66 57 76',4)),'Winding road ahead','Steep hill ahead','Car wash on the right'],
+['hill','Warning','Steep hill ahead','You may need to shift to a lower gear before going down.',dia(F('M24 46 74 68H24Z')+`<g transform="translate(51 42) rotate(24)">${F('M-15-14H6V7H-15Z')}${F('M8-8H15L19-1V7H8Z')}${C(-8,9,4)}${C(12,9,4)}</g>`),'Truck entrance on the right','Trucks are not allowed','Runaway lane for large vehicles'],
+['bump','Warning','Bump or uneven pavement ahead','Slow down and keep control of your vehicle.',dia(F('M24 62C32 62 32 46 39 46S46 62 50 62 55 46 61 46 68 62 76 62V66H24Z')),'Water flowing over the road','Two hills ahead','Parking garage entrance'],
+['railahead','Warning','Railway crossing ahead','Be ready to stop. The sign also shows the angle at which the tracks cross the road.',dia(P('M50 24V76',9)+P('M26 45H74M26 55H74',3)+P('M31 41V59M40 41V59M60 41V59M69 41V59',3)),'Bridge under repair ahead','Fence across the road','Four-lane road ahead'],
+['pedahead','Warning','Watch for pedestrians and be ready to share the road','Slow down, especially at night and near transit stops.',dia(g(man,50,50,1.45)),'No pedestrians allowed','Hiking trail entrance','Construction worker ahead'],
+['bikex','Warning','Bicycle crossing ahead','Watch for cyclists entering or crossing the road.',dia(g(bike,50,52,1.2)),'Bicycles are not allowed','Bicycle rental station','Official bicycle route'],
+['rocks','Warning','Watch for fallen rock','Rocks may be on the road, and more may fall.',dia(F('M27 73V37L36 33 40 42 47 47 49 58 58 73Z')+F('M55 38l7-2 4 6-5 6-7-3z')+F('M63 55l6-1 2 5-4 5-6-3z')+F('M66 68l6 0 1 5h-9z')),'Gravel road ahead','Steep hill, use low gear','Quarry trucks entering'],
+['clearance','Warning','Underpass ahead: the number is the clearance height','Take care if you are driving a tall vehicle.',dia(T('3.9 m',50,57,17)+F('M50 41 41 29H59Z')+F('M50 65 41 77H59Z')),'Maximum vehicle length','Distance to the next exit','Width of the lane ahead'],
+['hazard','Warning','Hazard close to the edge of the road','The lines slope down toward the side where you can safely pass.',`<defs><clipPath id="hz"><rect x="30" y="4" width="40" height="92" rx="4"/></clipPath></defs><rect x="30" y="4" width="40" height="92" rx="4" fill="${YEL}"/><g clip-path="url(#hz)">${P('M20-6 80 34M20 20 80 60M20 46 80 86M20 72 80 112',11)}</g>`,'Railway crossing barrier','Passing lane begins','Construction zone ends'],
+['construct','Temporary','Construction work ahead','Orange means a temporary condition. Speeding fines are doubled in construction zones when workers are present.',dia(C(42,30,5)+P('M42 37 47 53 38 72M47 53 55 72M43 41 56 50',6)+P('M50 42 66 64',3.5)+F('M60 72C63 60 74 62 77 72Z'),ORG),'Mining area, keep out','School crossing guard ahead','Garden centre on the right'],
+['survey','Temporary','Survey crew working on the road ahead','Slow down and watch for people near or on the road.',dia(C(37,33,5)+P('M37 40V56L31 74M37 56 43 74M37 44 50 42',6)+P('M62 44 54 74M62 44V74M62 44 70 74',3)+`<rect x="54" y="36" width="16" height="8" rx="2" fill="${K}"/>`,ORG),'Scenic lookout ahead','Photo radar ahead','Construction zone ends'],
+['flagger','Temporary','Traffic control person ahead','Slow down and follow their directions.',dia(C(42,33,5)+P('M42 40V57L35 76M42 57 49 76M42 44 60 48',6)+P('M62 28V76',3)+`<g transform="translate(37 11) scale(.5)">${oct(.44)}</g>`,ORG),'Stop sign ahead, then a school','Police checkpoint on this road','Pedestrian crossing ahead'],
+['arrowboard','Temporary','Lane ahead is closed: move in the direction of the arrow','Merge early and obey the posted speed limit.',`<rect x="2" y="20" width="96" height="60" rx="6" fill="#1b1c1e"/>`+[[18,50],[30,50],[42,50],[54,50],[66,50],[78,50],[69,40],[69,60],[60,31],[60,69]].map(p=>C(...p,4.6,'#ffb21a')).join(''),'One-way street ahead','Exit ramp closed on the right','Passing lane on the right'],
+['slowveh','Other','Slow-moving vehicle that travels at 40 km/h or less','You will see it on farm tractors and similar vehicles. Slow down as you approach.',F('M38 10H62L97 76 86 90H14L3 76Z',RED)+F('M50 24 82 80H18Z',ORG),'Dangerous goods on board','Vehicle that yields to all traffic','Broken-down vehicle ahead'],
+['hospital','Other','This way to a hospital','Green signs with white symbols guide you to places off the road.',box(T('H',50,76,72,'#fff'),'#00703c',8,8,84,84),'Helicopter landing pad','Highway entrance','Hotel ahead'],
+['flashgreen','Signals','You may turn left, go straight or turn right: oncoming traffic faces a red light','A flashing green is an advance green. Pedestrians must not cross unless their signal tells them to.',lamp('g',rays(77,'#1ba357')),'The light is about to turn yellow','Go straight only, no left turns','Stop first, then proceed'],
+['flashred','Signals','Come to a complete stop, then go when it is safe','Treat a flashing red light the same way as a stop sign.',lamp('r',rays(23,'#d01c22')),'Slow down and proceed with caution','Wait until the light turns green','The traffic light is about to change'],
+['flashyellow','Signals','Drive with caution','You do not have to stop, but slow down and stay alert.',lamp('y',rays(50,'#c98a00')),'Come to a full stop','Speed up before the red light','Left turns only'],
+['leftarrow','Signals','You may turn left from the left-turn lane','The arrow covers left turns only. Everyone going straight still waits for the green light.',lamp('r',C(50,77,11,'#1b1c1e')+`<path d="M61 73H51V67L38 77 51 87V81H61Z" fill="#2fd673"/>`),'You may go straight or turn left','You must wait, because the light is red','Left turns are prohibited'],
+['transit','Signals','Transit vehicles may go: other traffic and pedestrians must yield','This is a transit priority signal. In Toronto you will see it used for streetcars and buses.',`<g transform="translate(15 26) scale(.7)">${lamp('r')}</g><circle cx="50" cy="15" r="13" fill="#1b1c1e"/><rect x="47.5" y="6" width="5" height="18" fill="#fff"/>`,'The right lane may go','Pedestrians may cross in any direction','The signal is out of order'],
+['solidline','Signals','You are in the car: the solid line on your side means do not pass','If the line on your side is broken, you may pass when the way is clear.',`<rect x="4" y="4" width="92" height="92" rx="6" fill="#4a4d52"/>`+P('M52 4V96',3.4,YEL)+P('M45 4V96',3.4,YEL,'stroke-dasharray="14 11"')+P('M10 4V96M90 4V96',2.4,'#fff')+`<g transform="translate(71 66) scale(1.2)">${F('M-10 9V-1L-7-9H7L10-1V9H6V6H-6V9Z','#fff')}${F('M-5.5-6.5H5.5L7-1H-7Z')}</g>`,'You may pass when the way is clear','You are on a one-way road','You must move into the left lane'],
+];
+// ---------- rule questions: id, topic, question, answer, why, three wrong answers ----------
+const RULES=[
+['zero','G1 licence','What is the maximum blood-alcohol level for a G1 driver?','Zero','G1 and G2 drivers of any age, and all drivers aged 21 or under, must have a blood-alcohol level of zero.','0.05%','0.08%','0.02%'],
+['accomp','G1 licence','Who must sit beside you when you drive with a G1?','A fully licensed driver with at least four years of experience','They need a valid Class G or higher licence and must be the only other person in the front seat.','Anyone over 21 with a licence of any class','A G2 driver with at least two years of experience','A parent or guardian, with or without a licence'],
+['accbac','G1 licence','What blood-alcohol level must your accompanying driver stay under?','0.05%','They may need to take over, so the limit applies to them too.','0.08%','0.10%','There is no limit for passengers'],
+['night','G1 licence','During which hours may a G1 driver not drive?','Midnight to 5 a.m.','This applies every day of the week.','10 p.m. to 6 a.m.','11 p.m. to 4 a.m.','Sunset to sunrise'],
+['dvp','G1 licence','Which of these Toronto roads is off limits to a G1 driver with a family member beside them?','Don Valley Parkway','The DVP, the Gardiner Expressway, the QEW and 400-series highways posted above 80 km/h are off limits, unless your passenger is a driving instructor.','Yonge Street','Lake Shore Boulevard','Eglinton Avenue'],
+['instr','G1 licence','When may a G1 driver use a 400-series highway?','When accompanied by a licensed driving instructor','With an instructor in the car, a G1 driver may use any road.','During daylight hours on weekends','After holding the G1 for six months','When a G driver with four years of experience is beside them'],
+['wait','G1 licence','How long do you normally hold a G1 before you can take the G2 road test?','12 months, or 8 with an approved course','A ministry-approved beginner driver education course cuts the wait by four months.','6 months, or 3 with an approved course','24 months, or 12 with an approved course','There is no waiting period'],
+['g2pass','G1 licence','You are 18 and got your G2 last month. How many passengers aged 19 or under may you carry after midnight?','One','For the first six months, G2 drivers aged 19 or under may carry one young passenger from midnight to 5 a.m. Family members and a fully licensed driver in front are exceptions.','None','Three','As many as you have seatbelts for'],
+['novice','G1 licence','What happens the first time a novice driver is caught breaking a G1 condition?','A 30-day licence suspension','A second offence brings 90 days, and a third means losing your novice licence and starting again.','A warning letter only','A 24-hour suspension only','Two demerit points and no suspension'],
+['points','G1 licence','How many demerit points suspend a new driver\'s licence for 60 days?','9 or more','Fully licensed drivers are suspended at 15 points.','6 or more','12 or more','15 or more'],
+['default','Speed and space','No speed limit is posted on a city street. What is the limit?','50 km/h','In cities, towns and villages the limit is 50 km/h unless signs say otherwise. Many Toronto streets are posted lower.','40 km/h','60 km/h','80 km/h'],
+['rural','Speed and space','What is the speed limit outside cities, towns and villages when no sign is posted?','80 km/h','Watch for lower posted limits as you enter built-up areas.','60 km/h','90 km/h','100 km/h'],
+['twosec','Speed and space','In good conditions, how much space should you leave behind the vehicle ahead?','At least two seconds','Count from when the vehicle ahead passes a fixed object. Leave more in bad weather or behind large trucks and motorcycles.','At least one second','One car length at any speed','About five metres'],
+['rain','Speed and space','How should your following distance change on wet or icy roads?','Increase it','Tires grip less, so you need more distance to stop.','Keep it the same','Shorten it so others do not cut in','It only matters above 80 km/h'],
+['lightson','Speed and space','When must your headlights be on?','From half an hour before sunset to half an hour after sunrise, and in poor visibility','They are also required whenever you cannot clearly see people or vehicles 150 metres away.','Only when streetlights turn on','From one hour after sunset until sunrise, in rain or fog','Only on roads that have no streetlights'],
+['beam','Speed and space','How far from an oncoming vehicle must you switch to low beams?','Within 150 metres','Also use low beams when you are less than 60 metres behind another vehicle, unless you are passing it.','Within 50 metres','Within 75 metres','Within 500 metres'],
+['fog','Speed and space','Which headlights work best in fog?','Low beams','High beams reflect off fog and make it harder to see.','High beams','Parking lights only','Hazard lights with headlights off'],
+['allway','Right-of-way','Two cars reach an all-way stop at the same time. Who goes first?','The vehicle on the right','If one arrives first, it goes first. When they arrive together, the driver on the left yields.','The vehicle on the left','The larger vehicle','The vehicle turning left'],
+['uncontrolled','Right-of-way','You and a car on your right reach an intersection with no signs or lights at the same time. What do you do?','Yield to the car on your right','At uncontrolled intersections, vehicles approaching from the right have the right-of-way.','Go first, because you are on the left','Sound your horn and continue','Both drivers must wait for a third car'],
+['dark','Right-of-way','Traffic lights are out because of a power failure. How do you treat the intersection?','As an all-way stop','Yield to vehicles already in the intersection, then to those on your right.','As a green light for the wider road','As a yield sign for smaller cars','As a road closure'],
+['leftyield','Right-of-way','You are turning left on a regular green light. Who has the right-of-way?','Oncoming traffic and pedestrians','Wait for a clear gap in traffic and for people in the crosswalk.','You do, once you have signalled','You do, if you reached the light first','Only oncoming trucks and buses'],
+['driveway','Right-of-way','You are leaving a private driveway to enter a road. Who must yield?','You must yield to vehicles and pedestrians','Stop before the sidewalk, then yield to traffic on the road.','Vehicles on the road must let you in','Only pedestrians have to wait for you','Whoever is travelling more slowly'],
+['xover','Right-of-way','When may you drive on after stopping at a pedestrian crossover?','When pedestrians have completely crossed and are off the road','The same rule applies at school crossings with a crossing guard.','When pedestrians have passed your lane','When pedestrians reach the centre line','When no one is directly in front of you'],
+['roundabout','Right-of-way','Who has the right-of-way at a roundabout?','Vehicles already in the roundabout','Slow down, yield, and enter when there is a safe gap. Traffic moves counter-clockwise.','Vehicles about to enter','The vehicle with more passengers','Vehicles entering from the right'],
+['emerg','Right-of-way','An ambulance with flashing lights and siren is coming up behind you. What do you do?','Pull over to the right, clear of intersections, and stop','On a one-way road with more than two lanes, pull to the nearest curb. Stay stopped until it has passed.','Speed up to stay out of its way','Stop right where you are','Slow down and keep driving'],
+['moveover','Right-of-way','A tow truck is stopped on the shoulder with amber lights flashing. What must you do?','Slow down, and move over a lane if you can do so safely','The same applies to stopped emergency vehicles. Move over when there are two or more lanes in your direction.','Keep your speed and stay in your lane','Stop behind it until it leaves','Sound your horn as you pass'],
+['onered','Right-of-way','Is a right turn on a red light allowed?','Yes, after a complete stop when the way is clear, unless a sign forbids it','Yield to pedestrians, cyclists and other traffic first.','Yes, without stopping when no cars are coming','No, it is never allowed in Ontario','Only when you have a green arrow and no one is behind you'],
+['leftred','Right-of-way','When may you turn left on a red light?','From a one-way road onto a one-way road, after a full stop','Yield to all traffic and pedestrians, and check that no sign forbids it.','From a two-way road onto a one-way road','Whenever there is no oncoming traffic, after a full stop','Only at intersections with streetcar tracks'],
+['yellow','Right-of-way','The light turns yellow as you approach. What should you do?','Stop if you can do so safely','If you are too close to stop safely, go through with caution.','Speed up to beat the red light','Always stop, however hard you brake','Continue, because yellow means go'],
+['tcar','Toronto streets','A streetcar has stopped to let passengers on and off, with no safety island. Where must you stop?','At least two metres behind the rear doors','Wait until all passengers have boarded or reached the curb.','Beside the front doors','You may pass slowly on the right','At least ten metres in front of it'],
+['tcarleft','Toronto streets','On a two-way street, on which side do you pass a moving streetcar?','On the right','Passing on the left is only allowed on one-way streets.','On the left','On whichever side is clear','You may never pass a streetcar'],
+['island','Toronto streets','A streetcar is stopped at a stop that has a safety island. What may you do?','Pass at a reasonable, cautious speed','Passengers wait on the island, so you do not have to stop. Watch for sudden movements.','Pass at any speed below the limit','You must stop behind the rear doors','You must wait until it moves again'],
+['cyclist','Toronto streets','How much space must you leave when passing a cyclist, where practical?','At least one metre','If you cannot leave one metre, wait and pass when it is safe.','At least half a metre','At least 30 centimetres','No set distance, if you signal'],
+['bikelane','Toronto streets','You are turning right across a bike lane. What should you check first?','Mirrors and blind spot for cyclists coming up on your right','Signal, check, and enter the bike lane only where the line is broken.','Only the traffic light ahead','Only the car in front of you','Nothing, because cyclists must stop for you'],
+['bus','Toronto streets','A transit bus is signalling to leave a bus bay in front of you. What should you do?','Let it re-enter traffic','Transit buses often carry a sign on the back reminding you to yield.','Sound your horn and pass it','Speed up to get ahead of it','Move beside it so it stays put'],
+['schoolbus','School buses and trains','A school bus is stopped with red lights flashing on a two-way street with no median. Who must stop?','Traffic in both directions','Only drivers coming from the opposite side of a median do not have to stop.','Only traffic behind the bus','Only traffic facing the bus','No one, if children are not visible'],
+['bus20','School buses and trains','When approaching a stopped school bus from behind, how far back must you stop?','At least 20 metres','Do not move until the red lights stop flashing or the bus moves.','At least 5 metres','At least 10 metres','At least 50 metres'],
+['bus6','School buses and trains','How many demerit points can you get for failing to stop for a school bus?','6','There is also a heavy fine, even for a first offence.','2','3','4'],
+['rail5','School buses and trains','How far from the nearest rail must you stop at a railway crossing?','At least 5 metres','A train can take up to two kilometres to stop.','At least 1 metre','At least 3 metres','At least 30 metres'],
+['pass30','Passing and turning','How close to a pedestrian crossover is passing another vehicle forbidden?','Within 30 metres','The vehicle you are passing could be hiding someone who is crossing.','Within 5 metres','Within 10 metres','Within 100 metres'],
+['blind','Passing and turning','How do you check your blind spot before changing lanes?','Look over your shoulder','Mirrors do not show everything beside you.','Look in the rear-view mirror only','Open your window and listen','Use both side mirrors twice'],
+['passdone','Passing and turning','When is it safe to move back into your lane after passing?','When you can see the whole front of the passed vehicle in your rear-view mirror','This confirms that there is enough space between you.','As soon as your rear bumper clears it','When the other driver flashes their lights at you or waves','Immediately after you signal, whatever the distance'],
+['uturn','Passing and turning','How far must you be able to see in both directions to make a U-turn?','150 metres','U-turns are also illegal near hills, bridges, tunnels and railway crossings where your view is blocked.','30 metres','75 metres','100 metres'],
+['yellowline','Passing and turning','What do yellow lines on the road separate?','Traffic moving in opposite directions','White lines separate traffic moving in the same direction.','Traffic moving in the same direction','Parking spaces and bicycle lanes','Bus lanes and regular lanes'],
+['hydrant','Parking','How close to a fire hydrant may you park?','No closer than 3 metres','Firefighters need clear access.','No closer than 1 metre','No closer than 9 metres','No closer than 15 metres'],
+['parkint','Parking','How far from an intersection without traffic lights must you park?','At least 9 metres','If the intersection has traffic lights, the distance is 15 metres.','At least 3 metres','At least 6 metres','At least 30 metres'],
+['parkrail','Parking','How far from the nearest rail of a level railway crossing must you park?','At least 15 metres','Parking closer blocks other drivers\' view of the tracks.','At least 3 metres','At least 5 metres','At least 9 metres'],
+['curb','Parking','How close to the curb must you be when parked on the side of the road?','Within about 30 centimetres','Being too far out blocks traffic.','Within about 75 centimetres','Within about 1 metre','Touching the curb'],
+['uphill','Parking','You park facing uphill beside a curb. Which way do you turn your front wheels?','Left, toward the road','If the car rolls back, the curb will stop it.','Right, toward the curb','Straight ahead','It makes no difference with the brake on'],
+['downhill','Parking','You park facing downhill. Which way do you turn your front wheels?','Right, toward the curb or shoulder','The car will roll into the curb instead of traffic. With no curb, turn right whether you face up or down.','Left, toward the road','Straight ahead','Left if there is a curb, and straight if not'],
+['phone','Safety and the law','When may a driver use a hand-held phone?','Only to call 911 in an emergency','Using it while stopped at a light is illegal too.','When stopped at a red light','When driving below 40 km/h','To read a text, but not to reply'],
+['phonenov','Safety and the law','What does a novice driver face for a first distracted driving conviction?','A fine and a 30-day licence suspension','A second conviction brings 90 days, and a third cancels your licence.','A warning and no fine','Three demerit points only','A fine and a 3-day suspension'],
+['collision','Safety and the law','When must a collision be reported to the police?','If anyone is hurt or damage appears to be over $2,000','Below that amount with no injuries, you still have to exchange information with the other driver.','Only when someone is seriously hurt','Only if the drivers disagree about the cause','If damage appears to be over $500, or a car cannot be driven'],
+['remain','Safety and the law','How many demerit points can you get for leaving the scene of a collision?','7','Failing to stop for police also carries 7 points.','3','4','6'],
+['fire','Safety and the law','How far behind a fire vehicle responding to an alarm must you stay?','At least 150 metres','Following closer than this is illegal.','At least 30 metres','At least 60 metres','At least 500 metres'],
+['belt16','Safety and the law','Who is responsible for making sure passengers under 16 wear a seatbelt?','The driver','Not doing so carries a fine and 2 demerit points.','The passenger','The parents only','The oldest passenger'],
+['skid','Safety and the law','Your car starts to skid. What should you do?','Ease off the pedals and steer where you want to go','Hard braking or sudden steering makes a skid worse.','Brake as hard as you can and hold the wheel straight','Turn the wheel sharply the opposite way','Accelerate until the tires grip again'],
+['tired','Safety and the law','You feel drowsy while driving. What is the safest thing to do?','Pull over somewhere safe and rest','Open windows and loud music do not fix fatigue.','Open the window and carry on','Turn up the music','Drive faster to get home sooner'],
+];
+const NUMS=[['0','blood-alcohol level for G1 and G2 drivers'],['4 years','driving experience your accompanying driver needs'],['50 km/h','city limit where no sign is posted'],['80 km/h','limit outside built-up areas where no sign is posted'],['2 seconds','minimum following distance'],['1 m','space when passing a cyclist'],['2 m','stop behind a streetcar\'s rear doors'],['20 m','stop behind a school bus with red lights flashing'],['3 m','parking distance from a hydrant'],['9 m','parking distance from an intersection, or 15 m with lights'],['150 m','clear view for a U-turn, and distance behind a fire truck'],['30 m','no passing this close to a pedestrian crossover']];
+
+// ---------- interface text (French lives in fr.js) ----------
+const EN={title:'Toronto G1 test prep',other:'Français',practice:'Practice',mock:'Mock test',signs:'Signs',rules:'Rules',progress:'Progress',sections:'Sections',qset:'Question set',signtype:'Sign type',
+qsign:'What does this sign mean?',qsignal:'What does this signal mean?',qmark:'What does this pavement marking tell you?',altsign:'Road sign to identify',altsignal:'Signal or marking to identify',
+all:'Everything',miss:'My mistakes',clear:'All clear',none:'No mistakes to review',noneP:'Questions you get wrong will collect here until you answer them correctly.',doall:'Practise everything',
+left:n=>`${n} left to fix`,tried:(a,b)=>`${a} of ${b} questions tried`,no:'Not quite',yes:'Correct',next:'Next question',
+mH:'Take a full mock test',mP:'You get 20 questions on signs, then 20 on rules. DriveTest asks for at least 80% overall. Here you need 16 in each part, a stricter target so that you are ready in both.',mS:'signs to pass',mR:'rules to pass',mStart:'Start mock test',mNote:'There is no time limit. You can skip questions and change answers until you finish. Answers and explanations appear at the end, and your place is kept in this browser.',
+pass:'You passed this mock test',fail:'Not a pass yet',passed:'passed',need:n=>`${n} more needed`,again:'Take another',fix:'Practise my mistakes',review:n=>`Review what you missed (${n})`,perfect:'A perfect score. Nothing to review.',said:'You said: ',noans:'no answer',ans:'Answer: ',
+qn:(s,n)=>`${s?'Signs':'Rules'}, question ${n} of 20`,back:'Back',nx:'Next',skip:'Skip',answered:', answered',question:'Question',finish:'Finish and see score',finishL:n=>`Finish with ${n} unanswered`,quit:'Quit test',quit2:'Discard this test?',leftA:n=>`${n} left to answer`,doneA:'All questions answered',
+sH:'Learn the signs by shape and colour first',sP:'Red tells you to stop or forbids something. Yellow diamonds warn. Orange means road work. Tap a sign to show or hide its meaning.',hide:'Hide meanings and quiz myself',show:'Show all meanings',tap:'Tap to reveal',
+nH:'The numbers worth memorizing',tH:'Test day',
+t1:'You must be at least 16. Knowledge tests at DriveTest centres are walk-in, first come, first served. Bring acceptable identification, payment, and your glasses or contacts, since you also take a vision test.',
+t2:'The test takes about 30 minutes and is not timed. Arrive at least an hour before closing, and earlier on Saturdays and school holidays. If you fail, you pay the test fee again to retake it. It is offered in many languages.',
+t3:'Check fees, hours and accepted ID at <a href="https://drivetest.ca">drivetest.ca</a>. The real test is based on the official <a href="https://www.ontario.ca/document/official-mto-drivers-handbook">MTO Driver\'s Handbook</a>, so read it as well.',
+ready:'You look ready for the test',keep:'Keep going',begin:'Your progress starts with one question',readyP:'You passed your last three mock tests.',keepP:'A good target is three mock test passes in a row before you go to DriveTest.',kS:'of signs known',kR:'of rules known',kM:'mistakes to fix',kT:'mock tests passed',of:'of',mocks:'Mock tests',nopass:'not passed',hs:'signs',hr:'rules',noneT:'None taken yet.',first:'Take your first mock test',reset:'Reset progress',reset2:'Erase all progress for good?',saved:'Progress is saved only in this browser. A question counts as known when your latest answer was right.',
+share:'Copy link to share',copied:'Link copied',foot:'Independent study aid, not affiliated with DriveTest or the Ontario government. Rules checked against ontario.ca in December 2026. These are original practice questions, not the real test bank, and sign drawings are simplified. If anything differs, the official handbook is right.'};
+// ---------- data, rebuilt when the language changes ----------
+const FR=window.FR;let lang='en',U=EN;const Q={};
+SIGNS.forEach(([id,t,a,why,art,...bad])=>Q['s-'+id]={id:'s-'+id,sign:1,topic:t,art,en:[a,why,...bad],fr:FR&&FR.signs[id],ask:t!=='Signals'?'qsign':id==='solidline'?'qmark':'qsignal'});
+RULES.forEach(([id,t,q,a,why,...bad])=>Q['r-'+id]={id:'r-'+id,topic:t,en:[q,a,why,...bad],fr:FR&&FR.rules[id]});
+const all=Object.values(Q),S0=all.filter(q=>q.sign),R0=all.filter(q=>!q.sign);
+const $=i=>document.getElementById(i),mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const TN=t=>lang==='fr'?FR.topics[t]||t:t;
+const setLang=l=>{lang=l==='fr'&&FR?'fr':'en';U=lang==='fr'?FR.ui:EN;
+ all.forEach(q=>{const d=[...(q[lang]||q.en)];q.q=q.sign?U[q.ask]:d.shift();const a=d.shift();q.why=d.shift();q.o=[a,...d]});
+ document.documentElement.lang=lang+'-CA';document.title=U.title;
+ document.querySelectorAll('[data-t9]').forEach(e=>e.textContent=U[e.dataset.t9]);document.querySelectorAll('[data-h9]').forEach(e=>e.innerHTML=U[e.dataset.h9]);document.querySelectorAll('[data-l9]').forEach(e=>e.setAttribute('aria-label',U[e.dataset.l9]));
+ $('lang').lang=lang==='fr'?'en':'fr'};
+const svg=q=>`<svg viewBox="0 0 100 100" role="img" aria-label="${q.topic==='Signals'?U.altsignal:U.altsign}">${q.art}</svg>`;
+const face=q=>q.sign?`<div class="face">${svg(q)}</div>`:`<div class="face blade">${TN(q.topic)}</div>`;
+
+// ---------- state ----------
+const KEY='g1prep1',fresh=()=>({a:{},set:'all',cur:null,mock:null,hist:[],lang:null});let D=fresh();
+const load=h=>{let s=h;if(!s)try{s=JSON.parse(localStorage.getItem(KEY))}catch{}if(s&&s.a)D={...fresh(),...s};
+ if(D.cur&&!Q[D.cur.id])D.cur=null;if(D.mock&&D.mock.ids.some(i=>!Q[i]))D.mock=null};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch{}};
+const mark=(id,ok)=>{const r=D.a[id]||{n:0,c:0};D.a[id]={n:r.n+1,c:r.c+(ok?1:0),ok:ok?1:0,t:Date.now()}};
+const wrong=()=>all.filter(q=>D.a[q.id]&&!D.a[q.id].ok);
+const pool=()=>({all,signs:S0,rules:R0,miss:wrong()})[D.set]||all;
+
+// ---------- practice ----------
+const SETS=['all','signs','rules','miss'];
+const opts=(q,ord,pick,show)=>`<div class="opts">${ord.map((o,i)=>`<button data-o="${o}" ${show?'disabled':''} ${!show&&pick!=null?`aria-pressed="${pick===o}"`:''} class="${show?(o===0?'yes':o===pick?'no':''):(o===pick?'sel':'')}"><b>${i+1}</b><span>${q.o[o]}</span></button>`).join('')}</div>`;
+// unseen first, then missed, then least recently answered
+const next=()=>{const last=D.cur&&D.cur.id;let p=pool();if(p.length>1)p=p.filter(q=>q.id!==last);
+ if(!p.length){D.cur=null;return}
+ const un=mix(p.filter(q=>!D.a[q.id]&&(q.sign||D.set!=='all'||Object.keys(D.a).length))),ms=mix(p.filter(q=>D.a[q.id]&&!D.a[q.id].ok)),ol=p.filter(q=>D.a[q.id]&&D.a[q.id].ok).sort((x,y)=>D.a[x.id].t-D.a[y.id].t);
+ const q=(ms.length&&Math.random()<.3?ms[0]:0)||un[0]||ms[0]||ol[Math.random()*Math.min(6,ol.length)|0];
+ D.cur={id:q.id,ord:mix([0,1,2,3]),pick:null}};
+const practice=()=>{const m=wrong().length;
+ $('p-chips').innerHTML=SETS.map(k=>`<button data-set="${k}" aria-pressed="${D.set===k}">${U[k]}${k==='miss'?` (${m})`:''}</button>`).join('');
+ if(!D.cur)next();const c=D.cur;
+ if(!c){$('p-pic').innerHTML='<div class="face blade">'+U.clear+'</div><div class="pole"></div>';$('p-q').innerHTML=`<h2>${U.none}</h2><p>${U.noneP}</p><div class="row"><button class="go" data-set="all">${U.doall}</button></div>`;return}
+ const q=Q[c.id],done=c.pick!=null,p=pool(),seen=p.filter(x=>D.a[x.id]).length;
+ $('p-pic').innerHTML=face(q)+'<div class="pole"></div>';
+ $('p-q').innerHTML=`<p class="soft">${D.set==='miss'?U.left(m):U.tried(seen,p.length)}</p><h2>${q.q}</h2>${opts(q,c.ord,c.pick,done)}${done?`<div class="why"><strong style="color:var(${c.pick?'--red':'--ok'})">${c.pick?U.no:U.yes}</strong>${q.why}</div><div class="row"><button class="go" id="p-next">${U.next}</button></div>`:''}`};
+const answer=o=>{const c=D.cur;if(!c||c.pick!=null)return;c.pick=o;mark(c.id,o===0);save();practice();$('p-next').focus({preventScroll:true});$('p-next').scrollIntoView({block:'nearest'})};
+const advance=()=>{next();save();practice();if(innerWidth<=700)scrollTo(0,0)};
+$('v-practice').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.set){D.set=b.dataset.set;D.cur=null;advance()}else if(b.dataset.o)answer(+b.dataset.o);else if(b.id==='p-next')advance()});
+
+// ---------- mock test ----------
+const score=(M,s)=>M.ids.filter(i=>!!Q[i].sign===s&&M.ans[i]===0).length;
+const mock=()=>{const M=D.mock,V=$('v-mock');
+ if(!M){V.innerHTML=`<div style="background:var(--field)"><div class="w band"><h2>${U.mH}</h2><p class="lead">${U.mP}</p><div class="two" style="margin:28px 0"><div><div class="big">16/20</div>${U.mS}</div><div><div class="big">16/20</div>${U.mR}</div></div><button class="go" id="m-start">${U.mStart}</button></div></div><div class="w band"><p style="max-width:65ch">${U.mNote}</p></div>`;return}
+ if(M.done){const s=score(M,true),r=score(M,false),ok=s>15&&r>15,bad=M.ids.filter(i=>M.ans[i]!==0);
+ V.innerHTML=`<div style="background:var(--field)"><div class="w band"><h2>${ok?U.pass:U.fail}</h2><div class="two" style="margin:26px 0"><div><div class="big">${s}/20</div>${U.hs}, ${s>15?U.passed:U.need(16-s)}</div><div><div class="big">${r}/20</div>${U.hr}, ${r>15?U.passed:U.need(16-r)}</div></div><div class="row"><button class="go" id="m-start">${U.again}</button>${bad.length?`<button class="alt" id="m-fix">${U.fix}</button>`:''}</div></div></div><div class="w band"><h3 style="margin-bottom:14px">${bad.length?U.review(bad.length):U.perfect}</h3>${bad.map(i=>{const q=Q[i],a=M.ans[i];return`<div class="miss"><div>${q.sign?svg(q):`<strong>${TN(q.topic)}</strong>`}</div><div><strong>${q.q}</strong><p style="color:var(--red)">${U.said}${a==null?U.noans:q.o[a]}</p><p style="color:var(--ok)">${U.ans}${q.o[0]}</p><p>${q.why}</p></div></div>`}).join('')}</div>`;return}
+ const q=Q[M.ids[M.i]],n=Object.keys(M.ans).length,left=40-n;
+ const d=(a,b)=>M.ids.slice(a,b).map((x,i)=>`<button data-j="${a+i}" class="${M.ans[x]!=null?'has':''}" ${a+i===M.i?'aria-current="true"':''} aria-label="${U.question} ${a+i+1}${M.ans[x]!=null?U.answered:''}">${a+i+1}</button>`).join('');
+ V.innerHTML=`<div class="stage"><div class="w"><div class="pic">${face(q)}<div class="pole"></div></div><div class="ask"><div class="sheet"><p class="soft">${U.qn(q.sign,M.i%20+1)}</p><h2>${q.q}</h2>${opts(q,M.ord[M.i],M.ans[q.id]??null,false)}<div class="row"><button class="alt" id="m-prev" ${M.i?'':'disabled'}>${U.back}</button><button class="go" id="m-next" ${M.i<39?'':'disabled'}>${M.ans[q.id]!=null?U.nx:U.skip}</button></div></div></div></div></div>
+ <div class="w band"><div class="dots"><i>${U.signs}</i>${d(0,20)}<i>${U.rules}</i>${d(20,40)}</div><div class="row"><button class="go" id="m-done">${M.sure&&left?U.finishL(left):U.finish}</button><button class="alt" id="m-quit">${M.quit?U.quit2:U.quit}</button><span class="soft">${left?U.leftA(left):U.doneA}</span></div></div>`};
+$('v-mock').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const M=D.mock;let top=0;
+ if(b.id==='m-start'){D.mock={ids:[...mix(S0).slice(0,20),...mix(R0).slice(0,20)].map(q=>q.id),ord:Array.from({length:40},()=>mix([0,1,2,3])),ans:{},i:0};top=1}
+ else if(b.id==='m-fix'){D.set='miss';D.cur=null;save();location.hash='practice';return}
+ else if(b.id==='m-quit'){if(M.quit)D.mock=null;else M.quit=1}
+ else if(b.id==='m-done'){const left=40-Object.keys(M.ans).length;if(left&&!M.sure)M.sure=1;else{M.done=1;M.ids.forEach(i=>mark(i,M.ans[i]===0));D.hist.push({t:Date.now(),s:score(M,true),r:score(M,false)});top=1}}
+ else{M.quit=0;M.sure=0;if(b.dataset.o)M.ans[M.ids[M.i]]=+b.dataset.o;else{if(b.dataset.j)M.i=+b.dataset.j;else M.i+=b.id==='m-next'?1:-1;top=1}}
+ const f=b.id||(b.dataset.o?`[data-o="${b.dataset.o}"]`:'');save();mock();
+ const el=f&&(f[0]==='['?$('v-mock').querySelector(f):$(f));if(el&&!el.disabled)el.focus({preventScroll:true});if(top)scrollTo(0,0)});
+
+// ---------- signs ----------
+let type='All',hide=false,flip=new Set();
+const signs=()=>{const ts=['All','Regulatory','Warning','Temporary','Signals','Other'];
+ $('s-chips').innerHTML=ts.map(t=>`<button data-t="${t}" aria-pressed="${t===type}">${TN(t)}</button>`).join('');
+ $('s-hide').textContent=hide?U.show:U.hide;
+ $('s-grid').innerHTML=S0.filter(q=>type==='All'||q.topic===type).map(q=>`<button data-s="${q.id}">${svg(q)}<span>${hide!==flip.has(q.id)?`<span class="soft">${U.tap}</span>`:`<strong>${q.o[0]}</strong><small>${q.why}</small>`}</span></button>`).join('')};
+$('v-signs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset;
+ if(k.t)type=k.t;else if(k.s)flip.has(k.s)?flip.delete(k.s):flip.add(k.s);else{hide=!hide;flip.clear()}
+ signs();const el=k.s?$('s-grid').querySelector(`[data-s="${k.s}"]`):k.t?$('s-chips').querySelector(`[data-t="${k.t}"]`):0;if(el)el.focus({preventScroll:true})});
+
+// ---------- rules ----------
+const topics=[...new Set(R0.map(q=>q.topic))];
+const rules=()=>{$('r-nums').innerHTML=(lang==='fr'?FR.nums:NUMS).map(([n,t])=>`<div><b>${n}</b>${t}</div>`).join('');
+$('r-topics').innerHTML=topics.map(t=>`<div class="topic"><h3>${TN(t)}</h3><ul>${R0.filter(q=>q.topic===t).map(q=>`<li>${q.q} <strong>${q.o[0]}.</strong></li>`).join('')}</ul></div>`).join('')};
+
+// ---------- progress ----------
+let sure=false;
+const progress=()=>{const good=l=>l.filter(q=>D.a[q.id]?.ok).length,pc=l=>Math.round(good(l)/l.length*100);
+ const bar=(n,l)=>`<div><strong>${n}</strong><span>${good(l)} ${U.of} ${l.length}</span><div class="bar"><i style="width:${pc(l)}%"></i></div></div>`;
+ const last=D.hist.slice(-3),ready=last.length===3&&last.every(h=>h.s>15&&h.r>15),n=Object.keys(D.a).length;
+ $('v-progress').innerHTML=`<div style="background:var(--field)"><div class="w band"><h2>${ready?U.ready:n?U.keep:U.begin}</h2><p class="lead">${ready?U.readyP:U.keepP}</p><div class="nums" style="margin-top:26px"><div><b>${pc(S0)}${lang==='fr'?'\u00a0':''}%</b>${U.kS}</div><div><b>${pc(R0)}${lang==='fr'?'\u00a0':''}%</b>${U.kR}</div><div><b>${wrong().length}</b>${U.kM}</div><div><b>${D.hist.filter(h=>h.s>15&&h.r>15).length}/${D.hist.length}</b>${U.kT}</div></div></div></div>
+ <div class="w band two"><div><h3 style="margin-bottom:16px">${U.signs}</h3><div class="bars">${[...new Set(S0.map(q=>q.topic))].map(t=>bar(TN(t),S0.filter(q=>q.topic===t))).join('')}</div></div><div><h3 style="margin-bottom:16px">${U.rules}</h3><div class="bars">${topics.map(t=>bar(TN(t),R0.filter(q=>q.topic===t))).join('')}</div></div>
+ <div><h3 style="margin-bottom:12px">${U.mocks}</h3>${D.hist.length?D.hist.slice(-8).reverse().map(h=>`<p style="border-top:1px solid var(--line);padding-block:9px">${new Date(h.t).toLocaleDateString(lang+'-CA',{month:'short',day:'numeric'})}: ${U.hs} ${+h.s}/20, ${U.hr} ${+h.r}/20, <strong>${h.s>15&&h.r>15?U.passed:U.nopass}</strong></p>`).join(''):`<p>${U.noneT}</p><div class="row"><a href="#mock">${U.first}</a></div>`}
+ <div class="row" style="margin-top:28px"><button class="alt" id="g-reset">${sure?U.reset2:U.reset}</button></div><p class="soft" style="margin-top:10px;font-size:15px">${U.saved}</p></div></div>`};
+$('v-progress').addEventListener('click',e=>{if(e.target.id!=='g-reset')return;if(sure){D={...fresh(),lang:D.lang};save();sure=false}else sure=true;progress()});
+
+// ---------- routing and keys ----------
+const V={practice,mock,signs,rules,progress};let view='practice';
+const show=()=>{const h=location.hash.slice(1);view=V[h]?h:'practice';sure=false;
+ for(const k in V)$('v-'+k).hidden=k!==view;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));V[view]()};
+addEventListener('hashchange',()=>{show();scrollTo(0,0)});
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||!/^[1-4]$/.test(e.key))return;
+ const b=(view==='practice'?$('p-q'):view==='mock'?$('v-mock'):document.createElement('i')).querySelectorAll('.opts button')[e.key-1];if(b&&!b.disabled)b.click()});
+$('lang').addEventListener('click',()=>{D.lang=lang==='fr'?'en':'fr';save();setLang(D.lang);V[view]()});
+// the link button and offline support only make sense on the site's own address
+if(window===window.top&&location.protocol==='https:'){$('share').hidden=false;
+ $('share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname+(lang==='fr'?'?lang=fr':''));$('share').textContent=U.copied;setTimeout(()=>$('share').textContent=U.share,1800)}catch{}});
+ navigator.serviceWorker?.register('sw.js').catch(()=>{})}
+const start=d=>{load(d&&d.a?d:null);const p=new URLSearchParams(location.search).get('lang');if(p==='fr'||p==='en')D.lang=p;setLang(D.lang||((navigator.language||'').startsWith('fr')?'fr':'en'));show();save()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>D);
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
